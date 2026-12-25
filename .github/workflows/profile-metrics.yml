@@ -2,6 +2,11 @@ name: Refresh public profile metrics
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-metrics.yml'
+      - 'scripts/update_public_metrics.py'
   schedule:
     - cron: '15 2 * * *'
 
@@ -13,7 +18,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  public-terminal:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate public terminal metrics
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_public_metrics.py
+      - name: Commit updated card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/public-terminal-metrics.svg
+          git diff --cached --quiet || (git commit -m "chore: refresh public terminal card [skip ci]" && git push)
   metrics:
+    needs: public-terminal
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
