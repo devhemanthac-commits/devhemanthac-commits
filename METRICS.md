@@ -1,10 +1,10 @@
 # Profile terminal
 
-The profile README works without JavaScript or credentials. Each command is a native GitHub disclosure. The main terminal launch card links to a genuinely interactive webpage. The recorded SVG has been removed from the main view. The star charts query the four selected public repositories.
+The profile README itself is the terminal-style interface. Each command is a native GitHub disclosure. No recording-style preview or external site is required to interact with those controls. The deployed web shell is optional for users who prefer typing. The star charts query the four selected public repositories.
 
 ## Refresh detailed metrics
 
-The checked-in card is a dated public snapshot, not a simulated contribution graph. The workflow uses [lowlighter/metrics v3.34](https://github.com/lowlighter/metrics/releases/tag/v3.34) to replace it with generated statistics.
+The primary terminal metric card is refreshed by the repository's public-data job using GitHub's REST API, without a personal access token. The checked-in values are a verified snapshot (2026-12-25); if refresh fails the prior dated card remains. Detailed optional metrics use [lowlighter/metrics v3.34](https://github.com/lowlighter/metrics/releases/tag/v3.34) to replace it with generated statistics.
 
 1. In GitHub's personal access token settings, create a **classic token with no selected scopes**, for use with public data only. Set an expiration. Never share the value in chat, a README or a commit.
 2. In this profile repository's Settings → Secrets and variables → Actions, create a repository secret named `METRICS_TOKEN`.
