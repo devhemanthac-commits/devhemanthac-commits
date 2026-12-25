@@ -10,11 +10,13 @@ Hemanth Kumar M · CSE (AI & ML), Vidyavardhaka College of Engineering, Mysuru
 
 </div>
 
-[![Animated GitHub terminal statistics](https://github-stats-terminal-style-five.vercel.app/api/stats?username=devhemanthac-commits&theme=tokyonight&headerStyle=mac)](https://github.com/devhemanthac-commits)
+[![Open interactive Hemanth terminal](assets/launch-terminal.svg)](https://devhemanthac-commits.github.io/devhemanthac-commits/)
+
+**[Launch interactive terminal ↗](https://devhemanthac-commits.github.io/devhemanthac-commits/)** · Type commands or click shortcuts to fetch live public data. The profile also has native expandable command outputs below.
 
 ## `$ help`
 
-Expand a command to view its output. These are README controls, not a shell.
+Expand a command here to inspect its output, or launch the interactive terminal above for typed commands and live metrics. GitHub itself does not execute JavaScript inside READMEs.
 
 <details open>
 <summary><code>$ whoami</code> — developer profile</summary>
@@ -108,4 +110,4 @@ Technologies listed reflect personal learning and project use, not certification
 
 ---
 
-<sub>Built with a compact ASCII-inspired header, [terminal-style stats](https://github.com/yogeshwaran01/github-stats-terminal-style), [Metrics](https://github.com/lowlighter/metrics), and [Hyperweave](https://github.com/InnerAura/hyperweave). Name design inspired by [readme-ascii](https://github.com/ajmeese7/readme-ascii). Public GitHub data only. [Metrics setup](METRICS.md) · [Interactive terminal source](docs/index.html).</sub>
+<sub>Built with a compact ASCII-inspired header, [terminal-style stats design inspiration](https://github.com/yogeshwaran01/github-stats-terminal-style), [Metrics](https://github.com/lowlighter/metrics), and [Hyperweave](https://github.com/InnerAura/hyperweave). Name design inspired by [readme-ascii](https://github.com/ajmeese7/readme-ascii). Public GitHub data only. [Metrics setup](METRICS.md) · [Interactive terminal source](docs/index.html).</sub>
