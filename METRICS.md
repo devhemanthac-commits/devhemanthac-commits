@@ -15,7 +15,7 @@ The workflow intentionally skips when the secret is missing; the dated snapshot 
 
 ## Interactive terminal
 
-To enable the command-input website, use repository Settings → Pages → Deploy from a branch → main /docs. GitHub Pages is required for visitors to type commands from the profile. Once deployed the link is https://devhemanthac-commits.github.io/devhemanthac-commits/. Locally, open `docs/index.html` using a simple static server, e.g. `python -m http.server 8000 --directory docs`.
+To enable the command-input website, use repository Settings → Pages → Deploy from a branch → terminal-site /docs. This dedicated branch can be published before merging the README PR; it should remain the Pages source. GitHub Pages is required for visitors to type commands from the profile. Once deployed the link is https://devhemanthac-commits.github.io/devhemanthac-commits/. Locally, open `docs/index.html` using a simple static server, e.g. `python -m http.server 8000 --directory docs`.
 
 The terminal is a read-only interactive interface. Commands are whitelisted and cannot run OS commands. Live metrics query GitHub’s public REST and public search APIs without credentials. If rate-limited, it uses clearly dated verified snapshots only where available. The starred repository and language breakdowns are explicitly scoped to the four featured projects.
 
