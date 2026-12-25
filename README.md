@@ -59,12 +59,12 @@
 ![HTML5](https://img.shields.io/badge/HTML5-A7472A?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-245C9D?style=flat-square&logo=css&logoColor=white) ![React](https://img.shields.io/badge/React-246070?style=flat-square&logo=react&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-334155?style=flat-square&logo=openapiinitiative&logoColor=white)
 
 **Data & machine learning**  
-![MySQL](https://img.shields.io/badge/MySQL-24546B?style=flat-square&logo=mysql&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit-learn-BD681C?style=flat-square&logo=scikitlearn&logoColor=white) ![NLTK](https://img.shields.io/badge/NLTK-375F7A?style=flat-square&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-24546B?style=flat-square&logo=mysql&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-BD681C?style=flat-square&logo=scikitlearn&logoColor=white) ![NLTK](https://img.shields.io/badge/NLTK-375F7A?style=flat-square&logo=python&logoColor=white)
 
 **Cloud & developer tooling**  
 ![AWS](https://img.shields.io/badge/AWS-85581C?style=flat-square&logo=amazonwebservices&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-315CA8?style=flat-square&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-24699A?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-9D4C3B?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white)
 
-<sub>Technologies reflect confirmed learning and real project usage, not claimed mastery.</sub>
+<sub>Tools I use across coursework, personal projects and open-source contributions.</sub>
 
 ## Open-source contributions
 
