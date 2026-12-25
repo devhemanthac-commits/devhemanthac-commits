@@ -1,0 +1,49 @@
+name: Refresh public profile metrics
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 2 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: public-profile-metrics
+  cancel-in-progress: false
+
+jobs:
+  metrics:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+    steps:
+      - name: Check metrics setup
+        if: env.METRICS_TOKEN == ''
+        run: echo 'Add a public-data-only METRICS_TOKEN repository secret to enable the refresh.'
+      - name: Metrics embed
+        if: env.METRICS_TOKEN != ''
+        uses: lowlighter/metrics@v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ github.token }}
+          user: devhemanthac-commits
+          filename: assets/github-metrics.svg
+          committer_message: 'chore: refresh public GitHub metrics [skip ci]'
+          output_condition: data-changed
+          base: header, activity, community, repositories, metadata
+          repositories_affiliations: owner
+          repositories_forks: 'no'
+          config_timezone: Asia/Kolkata
+          plugin_isocalendar: 'yes'
+          plugin_isocalendar_duration: half-year
+          plugin_languages: 'yes'
+          plugin_languages_limit: 8
+          plugin_languages_details: percentage
+          plugin_activity: 'yes'
+          plugin_activity_visibility: public
+          plugin_activity_limit: 5
+          plugin_followup: 'yes'
+          plugin_followup_sections: repositories
