@@ -1,4 +1,4 @@
-"""Refresh a public-only GitHub terminal card, retaining the previous file on errors."""
+"""Refresh the public-only GitHub activity card, retaining the previous file on errors."""
 import datetime as dt
 import json
 import os
@@ -35,15 +35,15 @@ def count(q):
 def svg(values, date):
     cells = []
     for i, (label, value) in enumerate(values):
-        x, y = 24 + i % 3 * 206, 64 + i // 3 * 66
-        cells.append(f'<text x="{x}" y="{y}" fill="#a9b1d6" font-size="11">{escape(label)}</text><text x="{x}" y="{y+30}" fill="#7aa2f7" font-size="26" font-weight="bold">{int(value)}</text>')
+        x, y = 20 + i % 3 * 220, 57 + i // 3 * 83
+        cells.append(f'<rect x="{x}" y="{y}" width="208" height="73" rx="11" fill="#19243a" stroke="#334663"/><text x="{x+14}" y="{y+22}" fill="#afbdd2" font-size="11" font-weight="bold" letter-spacing=".7">{escape(label)}</text><text x="{x+14}" y="{y+53}" fill="#92e1e0" font-size="29" font-weight="bold">{int(value)}</text>')
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="640" height="205" viewBox="0 0 640 205" role="img" aria-labelledby="title"><title id="title">GitHub public metrics, {date}</title>'
-        '<rect x="1" y="1" width="638" height="203" rx="12" fill="#16161e" stroke="#414868"/><g font-family="monospace">'
-        '<text x="24" y="27" fill="#9ece6a" font-size="14">$ neofetch --public</text>'
-        f'<text x="616" y="27" text-anchor="end" fill="#a9b1d6" font-size="11">AS OF {date}</text><path d="M24 39H616" stroke="#414868"/>'
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="700" height="247" viewBox="0 0 700 247" role="img" aria-labelledby="title"><title id="title">GitHub activity at a glance, {date}</title>'
+        '<rect x="1" y="1" width="698" height="245" rx="16" fill="#101827" stroke="#40506c"/><g font-family="Arial,sans-serif">'
+        '<text x="20" y="32" font-size="20" fill="#eef4ff" font-weight="bold">Activity at a glance</text>'
+        f'<text x="680" y="32" text-anchor="end" fill="#c3cae1" font-size="11">AS OF {date}</text>'
         + "".join(cells) +
-        '<text x="24" y="190" fill="#a9b1d6" font-size="10">GitHub public profile and public contribution search • daily refresh</text></g></svg>\n'
+        '<text x="20" y="232" fill="#9eaec8" font-size="10">Public GitHub profile &amp; contributions · Refreshed daily</text></g></svg>\n'
     )
 
 def main():
@@ -57,7 +57,7 @@ def main():
         ("MERGED PRs", count(q + "is:pr is:merged")),
         ("PUBLIC ISSUES", count(q + "is:issue")),
     ]
-    out = Path("assets/public-terminal-metrics.svg")
+    out = Path("assets/profile-activity.svg")
     date = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date().isoformat()
     out.write_text(svg(data, date), encoding="utf-8")
     print("Public metric card refreshed.")
