@@ -1,6 +1,6 @@
 # Profile terminal
 
-The profile README works without JavaScript or credentials. Each command is a native GitHub disclosure, with an animated terminal embed and links to actual GitHub data. The star charts query the four selected public repositories.
+The profile README works without JavaScript or credentials. Each command is a native GitHub disclosure. The main terminal launch card links to a genuinely interactive webpage. The recorded SVG has been removed from the main view. The star charts query the four selected public repositories.
 
 ## Refresh detailed metrics
 
@@ -15,9 +15,9 @@ The workflow intentionally skips when the secret is missing; the dated snapshot 
 
 ## Interactive terminal
 
-To enable the command-input website, use repository Settings → Pages → Deploy from a branch → main /docs. GitHub Pages is optional. Locally, open `docs/index.html` using a simple static server, e.g. `python -m http.server 8000 --directory docs`.
+To enable the command-input website, use repository Settings → Pages → Deploy from a branch → main /docs. GitHub Pages is required for visitors to type commands from the profile. Once deployed the link is https://devhemanthac-commits.github.io/devhemanthac-commits/. Locally, open `docs/index.html` using a simple static server, e.g. `python -m http.server 8000 --directory docs`.
 
-The terminal is a simulated profile interface. Commands are whitelisted and cannot run OS commands. Live metrics query GitHub's public REST API without credentials and may be rate-limited. The starred repository and language breakdowns are explicitly scoped to the four featured projects.
+The terminal is a read-only interactive interface. Commands are whitelisted and cannot run OS commands. Live metrics query GitHub’s public REST and public search APIs without credentials. If rate-limited, it uses clearly dated verified snapshots only where available. The starred repository and language breakdowns are explicitly scoped to the four featured projects.
 
 ## Credits
 
