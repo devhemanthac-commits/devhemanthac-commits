@@ -10,13 +10,22 @@ Hemanth Kumar M · CSE (AI & ML), Vidyavardhaka College of Engineering, Mysuru
 
 </div>
 
-[![Open interactive Hemanth terminal](assets/launch-terminal.svg)](https://devhemanthac-commits.github.io/devhemanthac-commits/)
+## `hemanth@github:~$ help`
 
-**[Launch interactive terminal ↗](https://devhemanthac-commits.github.io/devhemanthac-commits/)** · Type commands or click shortcuts to fetch live public data. The profile also has native expandable command outputs below.
+```text
+HEMANTH SHELL / Profile
+$ help
+  whoami              Identity & focus
+  neofetch / stats    GitHub metrics
+  ls projects/        Featured projects
+  git log --opensource Upstream contributions
+  languages           Technical toolkit
+  stars --projects    Project star history
+  cat goals.txt       Next goals
+  contact             Connect
+```
 
-## `$ help`
-
-Expand a command here to inspect its output, or launch the interactive terminal above for typed commands and live metrics. GitHub itself does not execute JavaScript inside READMEs.
+**Click any command below to expand its output inside this README.**
 
 <details open>
 <summary><code>$ whoami</code> — developer profile</summary>
@@ -33,7 +42,14 @@ mission    Turn ideas into testable, useful systems.
 <details>
 <summary><code>$ neofetch</code> / <code>$ stats</code> — GitHub metrics</summary>
 
-![Public GitHub metrics](assets/github-metrics.svg)
+![Terminal public GitHub metrics](assets/public-terminal-metrics.svg)
+
+<details>
+<summary><code>$ metrics --detailed</code></summary>
+
+![Detailed GitHub Metrics card](assets/github-metrics.svg)
+
+</details>
 
 [Live contribution activity](https://github.com/devhemanthac-commits#year-list) · [Repositories](https://github.com/devhemanthac-commits?tab=repositories) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3Adevhemanthac-commits+is%3Apublic) · [Issues](https://github.com/issues?q=is%3Aissue+author%3Adevhemanthac-commits+is%3Apublic)
 
@@ -64,7 +80,7 @@ mission    Turn ideas into testable, useful systems.
 </details>
 
 <details>
-<summary><code>$ cat skills.txt</code> — technical toolkit</summary>
+<summary><code>$ languages</code> / <code>$ cat skills.txt</code> — technical toolkit</summary>
 
 | Area | Technologies |
 | :--- | :--- |
@@ -110,4 +126,6 @@ Technologies listed reflect personal learning and project use, not certification
 
 ---
 
-<sub>Built with a compact ASCII-inspired header, [terminal-style stats design inspiration](https://github.com/yogeshwaran01/github-stats-terminal-style), [Metrics](https://github.com/lowlighter/metrics), and [Hyperweave](https://github.com/InnerAura/hyperweave). Name design inspired by [readme-ascii](https://github.com/ajmeese7/readme-ascii). Public GitHub data only. [Metrics setup](METRICS.md) · [Interactive terminal source](docs/index.html).</sub>
+Want to type commands instead of expanding them? [Open the optional interactive shell](https://devhemanthac-commits.github.io/devhemanthac-commits/).
+
+<sub>Built with a compact ASCII-inspired header, [terminal-style stats design inspiration](https://github.com/yogeshwaran01/github-stats-terminal-style), [Metrics](https://github.com/lowlighter/metrics), and [Hyperweave](https://github.com/InnerAura/hyperweave). Name design inspired by [readme-ascii](https://github.com/ajmeese7/readme-ascii). Public GitHub data only. [Metrics setup](METRICS.md) · [Terminal source](docs/index.html).</sub>
