@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hemanth · developer terminal</title>
+<style>
+:root{color-scheme:dark;--bg:#16161e;--panel:#1a1b26;--line:#414868;--fg:#c0caf5;--blue:#7aa2f7;--green:#9ece6a;--muted:#a9b1d6}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#24283b,#16161e 75%);color:var(--fg);font:15px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;min-height:100vh;padding:clamp(12px,4vw,48px)}main{max-width:900px;margin:auto}header{margin-bottom:22px}h1{font-size:clamp(27px,6vw,44px);letter-spacing:.12em;margin:0;color:var(--blue)}p{margin:6px 0 12px}a{color:#7dcfff}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #7dcfff;outline-offset:3px}section{border:1px solid var(--line);border-radius:13px;background:var(--panel);overflow:hidden}.bar{display:flex;align-items:center;gap:7px;padding:11px 14px;background:#16161e;border-bottom:1px solid var(--line)}.dot{width:10px;height:10px;border-radius:50%}.bar span:last-child{margin-left:auto;color:var(--muted);font-size:12px}.output{padding:16px;min-height:260px;max-height:58vh;overflow:auto;overflow-wrap:anywhere}.entry{margin:0 0 16px;white-space:pre-wrap}.command{color:var(--green);font-weight:bold;margin-bottom:8px}.answer{white-space:pre-wrap}.menu{display:flex;flex-wrap:wrap;gap:8px;padding:14px 16px}.menu button{border:1px solid var(--line);background:#24283b;color:var(--fg);font:inherit;font-size:12px;padding:8px 10px;border-radius:6px;cursor:pointer;min-height:44px}.menu button:hover{border-color:var(--blue);color:var(--blue)}form{border-top:1px solid var(--line);display:flex;align-items:center;padding:14px 16px;gap:10px}label{color:var(--green);white-space:nowrap}input{min-width:0;flex:1;background:transparent;border:0;color:var(--fg);font:inherit;padding:8px}form button{background:var(--blue);color:#16161e;font:inherit;font-weight:bold;border:0;border-radius:5px;padding:8px 13px;min-height:44px;cursor:pointer}small{display:block;color:var(--muted);margin-top:12px}img{max-width:100%;height:auto;border-radius:7px}.error{color:#f7768e}@media(max-width:480px){body{padding:12px}.bar span:last-child{font-size:10px}.output{padding:12px}.menu{padding:12px}form{padding:12px;gap:6px}label{font-size:12px}} 
+</style></head>
+<body><main><header><h1>HEMANTH<span aria-hidden="true">_</span></h1><p>AI/ML student · Building intelligent systems, one commit at a time.</p><a href="https://github.com/devhemanthac-commits">GitHub profile</a> · <a href="https://www.linkedin.com/in/og-hemanth-kumar-m/">LinkedIn</a></header>
+<section aria-label="Interactive developer terminal"><div class="bar"><span class="dot" style="background:#f7768e"></span><span class="dot" style="background:#e0af68"></span><span class="dot" style="background:#9ece6a"></span><span>hemanth@github:~</span></div><div id="output" class="output" role="log" aria-live="polite"><div class="entry">Welcome. Type <strong>help</strong> or select a command below. This is a read-only profile terminal.</div></div><form id="cli"><label for="input">hemanth:~$</label><input id="input" name="command" type="text" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="help" aria-label="Terminal command"><button type="submit">Run</button></form><nav class="menu" aria-label="Available commands" id="menu"></nav></section>
+<small>Public GitHub data only. GitHub's API can rate-limit requests; unavailable stats are reported, never invented. No shell execution or credential collection.</small></main>
+<script>
+'use strict';
+const user='devhemanthac-commits', github='https://github.com/'+user, api='https://api.github.com';
+const projects=[
+ {name:'OptiCrowd',slug:'opticrowd',desc:'Synchronized spatial smartphone light shows.'},
+ {name:'CleanLoop',slug:'cleanloop',desc:'NSS-led waste hotspot reporting and strategic bin placement.'},
+ {name:'RL Environment',slug:'RL-Environment',desc:'Content moderation RL gym with reward shaping and agent evaluation.'},
+ {name:'AI Resume Analyzer',slug:'AI-Resume-Analyzer',desc:'NLP preprocessing and unsupervised resume clustering.'}
+];
+const out=document.querySelector('#output'),input=document.querySelector('#input'),menu=document.querySelector('#menu'),form=document.querySelector('#cli');
+const commands=['help','whoami','neofetch','stats','ls projects','languages','git log','pr','stars','cat skills.txt','cat goals.txt','contact','clear'];
+const links=[['Hachi #714 · merged — Ignore generated build artifacts','https://github.com/OpenGigantic/hachi/pull/714'],['Hachi #715 · merged — Improve Dictate menu copy','https://github.com/OpenGigantic/hachi/pull/715']];
+const cache=new Map();let history=[],cursor=0;
+async function json(path){
+  if(cache.has(path)&&Date.now()-cache.get(path).time<120000)return cache.get(path).data;
+  const res=await fetch(api+path,{headers:{Accept:'application/vnd.github+json'},credentials:'omit'});
+  if(!res.ok)throw new Error(res.status===403||res.status===429?'GitHub API rate limit reached. Try again later.':'GitHub API returned '+res.status+'.');
+  const data=await res.json();cache.set(path,{time:Date.now(),data});return data;
+}
+function line(parent,text){const p=document.createElement('div');p.textContent=text;parent.append(p);return p}
+function link(parent,title,url){const p=document.createElement('div'),a=document.createElement('a');a.textContent=title;a.href=url;a.target='_blank';a.rel='noopener noreferrer';p.append(a);parent.append(p)}
+function image(parent,url,alt){const img=document.createElement('img');img.src=url;img.alt=alt;img.loading='lazy';img.addEventListener('error',()=>{img.remove();line(parent,'Chart unavailable; see the repository link above.')});parent.append(img)}
+async function execute(raw){
+ const cmd=raw.trim().toLowerCase().replace(/\s+/g,' ');if(!cmd)return;
+ if(cmd==='clear'){out.replaceChildren();return}
+ const entry=document.createElement('div');entry.className='entry';out.append(entry);line(entry,'hemanth:~$ '+raw).className='command';const answer=document.createElement('div');answer.className='answer';entry.append(answer);out.scrollTop=out.scrollHeight;
+ const reply=t=>line(answer,t);
+ try{
+ switch(cmd){
+ case 'help':reply(commands.join('  ·  '));break;
+ case 'whoami':reply('Hemanth Kumar M\nBE CSE (AI & ML) · Vidyavardhaka College of Engineering, Mysuru\nMachine learning · software engineering · open source');break;
+ case 'neofetch':case 'stats':{
+  reply('Fetching public GitHub metrics…');const u=await json('/users/'+user);
+  answer.replaceChildren();reply('PUBLIC REPOSITORIES  '+u.public_repos+'\nFOLLOWERS           '+u.followers+'\nFOLLOWING           '+u.following+'\nPUBLIC GISTS        '+u.public_gists);
+  link(answer,'Contribution calendar and full activity',github+'#year-list');
+  if(cmd==='stats'){const rs=await Promise.all(projects.map(p=>json('/repos/'+user+'/'+p.slug)));reply('Featured repositories (live):');rs.forEach(r=>reply(r.name+'  ★ '+r.stargazers_count+'  forks '+r.forks_count));}
+  break}
+ case 'ls':case 'ls projects':case 'ls projects/':case 'projects':projects.forEach(p=>{link(answer,p.name,github+'/'+p.slug);reply(p.desc+'\n')});break;
+ case 'languages':{
+  reply('Fetching language bytes for four featured repositories…');const ls=await Promise.all(projects.map(p=>json('/repos/'+user+'/'+p.slug+'/languages')));const totals={};ls.forEach(o=>Object.entries(o).forEach(([k,v])=>totals[k]=(totals[k]||0)+v));let sum=Object.values(totals).reduce((a,b)=>a+b,0);answer.replaceChildren();reply('Featured-project language breakdown (GitHub language bytes):');if(!sum)reply('No language data available.');else Object.entries(totals).sort((a,b)=>b[1]-a[1]).forEach(([k,v])=>reply(k.padEnd(17)+' '+(100*v/sum).toFixed(1)+'%'));break}
+ case 'git log':{
+  reply('Fetching recent public GitHub activity…');const events=await json('/users/'+user+'/events/public?per_page=10');answer.replaceChildren();if(!events.length)reply('No recent public events returned.');events.slice(0,10).forEach(e=>{reply(e.created_at.slice(0,10)+'  '+e.type.replace(/Event$/,'')+'  '+e.repo.name);link(answer,'View repository','https://github.com/'+e.repo.name)});break}
+ case 'pr':case 'git log --opensource':links.forEach(([title,url])=>link(answer,title,url));link(answer,'All public PRs','https://github.com/pulls?q=is%3Apr+author%3A'+user+'+is%3Apublic');break;
+ case 'stars':case 'stars --projects':projects.forEach(p=>{link(answer,p.name+' star history',github+'/'+p.slug+'/stargazers');image(answer,'https://hyperweave.app/v1/chart/stars/'+user+'/'+p.slug+'/automata.static?variant=bone&v=2',p.name+' public star history')});break;
+ case 'cat skills.txt':case 'skills':reply('Languages: Python · Java · C · JavaScript\nWeb: HTML · CSS · REST APIs · React\nData/ML: MySQL · NLTK · scikit-learn\nCloud/tooling: AWS · Google Cloud · Docker · Git · GitHub');break;
+ case 'cat goals.txt':case 'goals':reply('2027 goals\n• Prepare for GSoC through consistent, tested open-source contributions.\n• Strengthen ML evaluation and software engineering fundamentals.\n• Ship documented, reproducible projects and pursue AI engineering internships.');break;
+ case 'contact':link(answer,'LinkedIn · og-hemanth-kumar-m','https://www.linkedin.com/in/og-hemanth-kumar-m/');link(answer,'Email · dev.hemanth.ac@gmail.com','mailto:dev.hemanth.ac@gmail.com');break;
+ default:reply('Unknown command. Type help for the available commands.');
+ }
+ }catch(error){line(answer,error.message||'Could not fetch public data.').className='error';link(answer,'View GitHub directly',github)}finally{out.scrollTop=out.scrollHeight}
+}
+function run(cmd){if(!cmd.trim())return;history.push(cmd);cursor=history.length;execute(cmd)}
+commands.forEach(cmd=>{const b=document.createElement('button');b.type='button';b.textContent=cmd;b.addEventListener('click',()=>run(cmd));menu.append(b)});
+form.addEventListener('submit',e=>{e.preventDefault();run(input.value);input.value=''});input.addEventListener('keydown',e=>{if(e.key==='ArrowUp'){e.preventDefault();cursor=Math.max(0,cursor-1);input.value=history[cursor]||''}else if(e.key==='ArrowDown'){e.preventDefault();cursor=Math.min(history.length,cursor+1);input.value=history[cursor]||''}});
+</script></body></html>
