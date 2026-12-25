@@ -1,131 +1,117 @@
 <div align="center">
 
-<img src="assets/hemanth-ascii.svg" alt="HEMANTH — build, learn, contribute" width="480" />
+<img src="assets/profile-hero.svg" alt="Hemanth Kumar M — AI and ML student, open source contributor, Vidyavardhaka College of Engineering" width="880" />
 
-### AI/ML student · Building intelligent systems, one commit at a time.
-
-Hemanth Kumar M · CSE (AI & ML), Vidyavardhaka College of Engineering, Mysuru
-
-[LinkedIn](https://www.linkedin.com/in/og-hemanth-kumar-m/) · [Email](mailto:dev.hemanth.ac@gmail.com) · [GitHub](https://github.com/devhemanthac-commits)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/og-hemanth-kumar-m/) &nbsp; [![Email](https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:dev.hemanth.ac@gmail.com) &nbsp; [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/devhemanthac-commits)
 
 </div>
 
-## `hemanth@github:~$ help`
+## A little about me
 
-```text
-HEMANTH SHELL / Profile
-$ help
-  whoami              Identity & focus
-  neofetch / stats    GitHub metrics
-  ls projects/        Featured projects
-  git log --opensource Upstream contributions
-  languages           Technical toolkit
-  stars --projects    Project star history
-  cat goals.txt       Next goals
-  contact             Connect
-```
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong>01 &nbsp; / &nbsp; WHO I AM</strong>
+<p>I'm Hemanth, a CSE (AI &amp; ML) student at Vidyavardhaka College of Engineering, Mysuru. I turn ideas into practical software and explore how intelligent systems can be built, evaluated and improved.</p>
+</td>
+<td width="50%" valign="top">
+<strong>02 &nbsp; / &nbsp; WHERE I'M HEADED</strong>
+<p>Preparing for <strong>Google Summer of Code 2027</strong> through tested open-source contributions, stronger software engineering fundamentals and reproducible AI/ML projects.</p>
+</td>
+</tr>
+</table>
 
-**Click any command below to expand its output inside this README.**
+## Selected work
 
-<details open>
-<summary><code>$ whoami</code> — developer profile</summary>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/devhemanthac-commits/opticrowd"><img src="assets/project-opticrowd.svg" width="100%" alt="OptiCrowd: Connected devices · shared canvas"/></a>
+<p>Audience phones become synchronized light-show pixels through QR joining and optical mapping.</p>
+<p><sub><a href="https://github.com/devhemanthac-commits/opticrowd">Repository</a> · <a href="https://devhemanthac-commits.github.io/opticrowd/">Website</a> · <a href="https://www.producthunt.com/products/opticrowd">Product Hunt</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/devhemanthac-commits/cleanloop"><img src="assets/project-cleanloop.svg" width="100%" alt="CleanLoop: Community action · cleaner spaces"/></a>
+<p>NSS waste-hotspot reporting, cleanup coordination and strategic dustbin allocation.</p>
+<p><sub><a href="https://github.com/devhemanthac-commits/cleanloop">Repository</a> · <a href="https://cleanloop-community.pages.dev/">Live app</a></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/devhemanthac-commits/RL-Environment"><img src="assets/project-rl-environment.svg" width="100%" alt="RL Environment: Reward shaping · agent evaluation"/></a>
+<p>An environment for content moderation with reward shaping, curriculum learning and agent evaluation.</p>
+<p><sub><a href="https://github.com/devhemanthac-commits/RL-Environment">Repository</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/devhemanthac-commits/AI-Resume-Analyzer"><img src="assets/project-ai-resume-analyzer.svg" width="100%" alt="AI Resume Analyzer: NLP · unsupervised clustering"/></a>
+<p>Resume preprocessing and clustering with NLTK, TF-IDF, KMeans and DBSCAN.</p>
+<p><sub><a href="https://github.com/devhemanthac-commits/AI-Resume-Analyzer">Repository</a></sub></p>
+</td>
+</tr>
+</table>
 
-```text
-user       Hemanth Kumar M
-education  BE CSE (AI & ML) · VVCE
-focus      Machine learning · Software engineering · Open source
-mission    Turn ideas into testable, useful systems.
-```
+## My technical toolkit
 
-</details>
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-334F90?style=flat-square&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-685F12?style=flat-square&logo=javascript&logoColor=white)
 
-<details>
-<summary><code>$ neofetch</code> / <code>$ stats</code> — GitHub metrics</summary>
+**Web & APIs**  
+![HTML5](https://img.shields.io/badge/HTML5-A7472A?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-245C9D?style=flat-square&logo=css&logoColor=white) ![React](https://img.shields.io/badge/React-246070?style=flat-square&logo=react&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-334155?style=flat-square&logo=openapiinitiative&logoColor=white)
 
-![Terminal public GitHub metrics](assets/public-terminal-metrics.svg)
+**Data & machine learning**  
+![MySQL](https://img.shields.io/badge/MySQL-24546B?style=flat-square&logo=mysql&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit-learn-BD681C?style=flat-square&logo=scikitlearn&logoColor=white) ![NLTK](https://img.shields.io/badge/NLTK-375F7A?style=flat-square&logo=python&logoColor=white)
 
-<details>
-<summary><code>$ metrics --detailed</code></summary>
+**Cloud & developer tooling**  
+![AWS](https://img.shields.io/badge/AWS-85581C?style=flat-square&logo=amazonwebservices&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-315CA8?style=flat-square&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-24699A?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-9D4C3B?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white)
 
-![Detailed GitHub Metrics card](assets/github-metrics.svg)
+<sub>Technologies reflect confirmed learning and real project usage, not claimed mastery.</sub>
 
-</details>
+## Open-source contributions
 
-[Live contribution activity](https://github.com/devhemanthac-commits#year-list) · [Repositories](https://github.com/devhemanthac-commits?tab=repositories) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3Adevhemanthac-commits+is%3Apublic) · [Issues](https://github.com/issues?q=is%3Aissue+author%3Adevhemanthac-commits+is%3Apublic)
+> **Small fixes, real impact.** Two verified merged contributions to [OpenGigantic/Hachi](https://github.com/OpenGigantic/hachi).
 
-</details>
+| Contribution | What changed | Status |
+| :--- | :--- | :---: |
+| [Hachi #714](https://github.com/OpenGigantic/hachi/pull/714) | Excluded generated TypeScript build files to keep accidental artifacts out of version control. | Merged |
+| [Hachi #715](https://github.com/OpenGigantic/hachi/pull/715) | Refined the Dictate menu wording and added a regression assertion. | Merged |
 
-<details open>
-<summary><code>$ ls projects/</code> — selected work</summary>
+[Explore my public pull requests](https://github.com/search?q=author%3Adevhemanthac-commits+is%3Apr+is%3Apublic&type=pullrequests)
 
-| Project | What it does |
-| :--- | :--- |
-| [OptiCrowd](https://github.com/devhemanthac-commits/opticrowd) | Synchronizes audience smartphones into a spatial light show using QR joining and optical mapping. [Demo](https://devhemanthac-commits.github.io/opticrowd/) |
-| [CleanLoop](https://github.com/devhemanthac-commits/cleanloop) | NSS-led waste reporting, recurring hotspot analysis and strategic dustbin placement. [Live app](https://cleanloop-community.pages.dev/) |
-| [RL Environment](https://github.com/devhemanthac-commits/RL-Environment) | Reinforcement learning environment for content moderation, reward shaping and agent evaluation. |
-| [AI Resume Analyzer](https://github.com/devhemanthac-commits/AI-Resume-Analyzer) | NLP preprocessing and unsupervised resume clustering with NLTK, TF-IDF, KMeans and DBSCAN. |
+## GitHub activity
 
-</details>
+<div align="center">
 
-<details>
-<summary><code>$ git log --opensource</code> — merged upstream contributions</summary>
+![Public GitHub metrics refreshed daily](assets/profile-activity.svg)
 
-| Upstream PR | Contribution | Status |
-| :--- | :--- | :--- |
-| [Hachi #714](https://github.com/OpenGigantic/hachi/pull/714) | Excluded generated TypeScript build artifacts from version control. | **Merged** |
-| [Hachi #715](https://github.com/OpenGigantic/hachi/pull/715) | Improved the Dictate menu wording and added a regression assertion. | **Merged** |
+</div>
 
-[All public pull requests](https://github.com/pulls?q=is%3Apr+author%3Adevhemanthac-commits+is%3Apublic)
-
-</details>
-
-<details>
-<summary><code>$ languages</code> / <code>$ cat skills.txt</code> — technical toolkit</summary>
-
-| Area | Technologies |
-| :--- | :--- |
-| Languages | Python, Java, C, JavaScript |
-| Web & APIs | HTML, CSS, REST APIs, React |
-| Data & ML | MySQL, NLTK, scikit-learn |
-| Cloud & tooling | AWS, Google Cloud, Docker, Git, GitHub |
-| Currently exploring | Reinforcement learning, AI evaluation, Spring Boot |
-
-Technologies listed reflect personal learning and project use, not certifications or proficiency rankings.
-
-</details>
+[Contribution history](https://github.com/devhemanthac-commits#year-list) · [Public repositories](https://github.com/devhemanthac-commits?tab=repositories) · [Public issues](https://github.com/search?q=author%3Adevhemanthac-commits+is%3Aissue+is%3Apublic&type=issues)
 
 <details>
-<summary><code>$ stars --projects</code> — project star history</summary>
+<summary><strong>Project growth · star history</strong></summary>
 
-[![OptiCrowd public star history](https://hyperweave.app/v1/chart/stars/devhemanthac-commits/opticrowd/automata.static?variant=bone&v=2)](https://github.com/devhemanthac-commits/opticrowd/stargazers)
+[![OptiCrowd star history](https://hyperweave.app/v1/chart/stars/devhemanthac-commits/opticrowd/automata.static?variant=bone&v=2)](https://github.com/devhemanthac-commits/opticrowd/stargazers)
 
-[![CleanLoop public star history](https://hyperweave.app/v1/chart/stars/devhemanthac-commits/cleanloop/automata.static?variant=bone&v=2)](https://github.com/devhemanthac-commits/cleanloop/stargazers)
+[![CleanLoop star history](https://hyperweave.app/v1/chart/stars/devhemanthac-commits/cleanloop/automata.static?variant=bone&v=2)](https://github.com/devhemanthac-commits/cleanloop/stargazers)
 
-[![RL Environment public star history](https://hyperweave.app/v1/chart/stars/devhemanthac-commits/RL-Environment/automata.static?variant=bone&v=2)](https://github.com/devhemanthac-commits/RL-Environment/stargazers)
+[![RL Environment star history](https://hyperweave.app/v1/chart/stars/devhemanthac-commits/RL-Environment/automata.static?variant=bone&v=2)](https://github.com/devhemanthac-commits/RL-Environment/stargazers)
 
-[![AI Resume Analyzer public star history](https://hyperweave.app/v1/chart/stars/devhemanthac-commits/AI-Resume-Analyzer/automata.static?variant=bone&v=2)](https://github.com/devhemanthac-commits/AI-Resume-Analyzer/stargazers)
-
-</details>
-
-<details>
-<summary><code>$ cat goals.txt</code> — next steps for 2027</summary>
-
-- Prepare for GSoC 2027 by contributing consistent, tested fixes to open-source projects.
-- Build reliable AI/ML applications, strengthen model evaluation and improve software engineering fundamentals.
-- Turn prototypes into documented, reproducible projects and pursue AI engineering internships.
+[![AI Resume Analyzer star history](https://hyperweave.app/v1/chart/stars/devhemanthac-commits/AI-Resume-Analyzer/automata.static?variant=bone&v=2)](https://github.com/devhemanthac-commits/AI-Resume-Analyzer/stargazers)
 
 </details>
 
-<details>
-<summary><code>$ contact</code> — connect</summary>
+## Looking ahead
 
-- [LinkedIn · og-hemanth-kumar-m](https://www.linkedin.com/in/og-hemanth-kumar-m/)
-- [Email · dev.hemanth.ac@gmail.com](mailto:dev.hemanth.ac@gmail.com)
-
-</details>
+> [!IMPORTANT]
+> **2027 focus:** Prepare for GSoC, ship documented and testable AI/ML projects, contribute meaningful fixes upstream, and pursue AI engineering internships.
 
 ---
 
-Want to type commands instead of expanding them? [Open the optional interactive shell](https://devhemanthac-commits.github.io/devhemanthac-commits/).
+<div align="center">
 
-<sub>Built with a compact ASCII-inspired header, [terminal-style stats design inspiration](https://github.com/yogeshwaran01/github-stats-terminal-style), [Metrics](https://github.com/lowlighter/metrics), and [Hyperweave](https://github.com/InnerAura/hyperweave). Name design inspired by [readme-ascii](https://github.com/ajmeese7/readme-ascii). Public GitHub data only. [Metrics setup](METRICS.md) · [Terminal source](docs/index.html).</sub>
+**Let's build something that matters.**  
+[LinkedIn](https://www.linkedin.com/in/og-hemanth-kumar-m/) · [dev.hemanth.ac@gmail.com](mailto:dev.hemanth.ac@gmail.com)
+
+<sub>Original profile design inspired by the <a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme">Awesome GitHub Profile README collection</a>. Public metrics refreshed from GitHub; star history by <a href="https://github.com/InnerAura/hyperweave">Hyperweave</a>.</sub>
+
+</div>
