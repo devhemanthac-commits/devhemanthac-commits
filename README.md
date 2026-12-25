@@ -2,7 +2,7 @@
 
 <img src="assets/profile-hero.svg" alt="Hemanth Kumar M — AI and ML student, open source contributor, Vidyavardhaka College of Engineering" width="880" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/og-hemanth-kumar-m/) &nbsp; [![Email](https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:dev.hemanth.ac@gmail.com) &nbsp; [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/devhemanthac-commits)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/og-hemanth-kumar-m/) &nbsp; [![Email](https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:dev.hemanth.ac@gmail.com) &nbsp; [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/devhemanthac-commits) &nbsp; [![Résumé PDF](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-334155?style=flat-square&logo=adobeacrobatreader&logoColor=white)](Hemanth_Kumar_M_Resume_Public.pdf)
 
 </div>
 
